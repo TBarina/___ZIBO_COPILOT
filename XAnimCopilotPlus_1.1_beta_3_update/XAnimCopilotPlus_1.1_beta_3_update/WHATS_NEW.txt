@@ -1,0 +1,108 @@
+XAnimCopilot+  -  WHAT'S NEW
+
+=====================================================================
+1.1 beta 3  (December 2026)
+=====================================================================
+  FIXED: microphones that refuse 16 kHz mono
+  - Some microphones / drivers refused the voice engine's format
+    ("PaErrorCode -9999 ... format is not supported") and the copilot
+    never heard you. The engine now opens the mic at whatever it
+    accepts (its own rate, 48 / 44.1 kHz, stereo, or another Windows
+    audio system) and converts the sound itself.
+  FIXED: install folders with accents (e.g. "D:\Jeux ete\...") - the
+    speech model and the copilot's voice now load there too.
+  FIXED: push-to-talk users - the background noise level is now learnt
+    between presses, not from your own voice (orders were thrown away).
+  NEW: "vertical speed minus one thousand" / "V/S plus 800" sets the
+    MCP V/S wheel (V/S mode engaged first).
+  NEW: altitudes said digit by digit ("one zero thousand" = 10000).
+  3D copilot: no more gap at his waist when he leans forward.
+
+  Automatic update from 1.1 beta 2 (INFO > UPDATE in the bar), no
+  X-Plane restart; reload the aircraft once afterwards for the 3D fix.
+  Older versions: download the full 1.1 beta 2 package first.
+
+=====================================================================
+1.1 beta 2  (December 2026)
+=====================================================================
+  NEW: the flight's profile in the copilot bar
+  - Open the bar's panel: your flight is drawn as its vertical profile -
+    taxi, takeoff, climb, cruise, descent, landing - with one round mark
+    per Boeing procedure and a ring around it for its checklist.
+  - Green = done, amber = running (it breathes), blue = next. The flown
+    part of the path is a green line, the rest small dots.
+  - A small aircraft glides along the path to where you are in the
+    flight, and never goes back behind it.
+  - Hover a mark: its name and state; click it: it does what is next
+    there (runs the procedure, reads its checklist, or answers CHECK).
+
+  Automatic update from 1.0 beta 1 and 1.1 beta 1 (INFO > UPDATE in the
+  bar), no X-Plane restart.
+
+=====================================================================
+1.1 beta 1  (December 2026)
+=====================================================================
+  NEW: macOS and Linux, and the Zibo 737-800 mod
+  - A package for each system: Windows, macOS (Apple Silicon and Intel),
+    Linux (x86-64), each with its own voice engine - nothing to install.
+  - The copilot now also flies the Zibo 737-800 mod: the installer finds
+    every Level Up / Zibo 737 and installs the copilot into each one (3D
+    figure where the aircraft has a place for it).
+  - macOS Intel: the copilot speaks with the Mac's own English voice (the
+    Piper voice everywhere else).
+
+  NEW: his hands, redone
+  - Every switch, button, knob and lever he uses has its own movement,
+    measured on the 3D cockpit: the fingertip lands on the control itself
+    (within a few millimetres), on 80 controls.
+  - Along a panel his hand goes from one switch straight to the next, in
+    the panel's order (window heat left to right, fuel pumps, packs, lights,
+    hydraulics...), without going back to rest in between and without
+    passing over the switches he does not touch.
+  - Real finger movements: the finger comes in, presses and lifts; knobs
+    (IRS, engine start, APU, autobrake, transponder) are pinched and turned
+    with a roll of the wrist; the speed brake lever is gripped.
+  - His movements start and stop softly, never at constant speed, and no
+    two are exactly alike.
+  - His eyes go to the control before his hand gets there.
+  - He looks at you while he talks (on the ground and in cruise; not on
+    the runway or low on the approach, his eyes stay on the instruments).
+  - Interrupted (a checklist, an idle movement), he puts things down and
+    comes back smoothly instead of jumping.
+
+  3D copilot
+  - X-Plane 12 materials: satin skin, wet eyes, matte cloth, metal wings and
+    buckle; a more natural iris.
+  - No more see-through specks at the seams (the head, the shoulders).
+  - The inside of his nostrils and mouth no longer glows in a dark cockpit.
+
+  Voice engine
+  - Stays on through short X-Plane freezes (scenery loading, screenshots);
+    says why when it stops (voice_log.txt).
+
+  Install
+  - Fixed: the installer and the uninstaller could stop on some PCs (drive
+    letters Windows lists but cannot open, and folder names with accents or
+    non-Latin letters).
+  - Support contact in README.txt: Discord razflp_26227.
+
+  After updating: reload the aircraft once (the 3D copilot is new).
+
+=====================================================================
+1.0 beta 1  (November 2026)
+=====================================================================
+  First public beta.
+  - Animated 3D copilot: he flows the FCOM procedures by hand, on the real
+    switches, from preflight to secure.
+  - Boeing checklists read aloud, with the cockpit's real values.
+  - Voice commands (push-to-talk) and a copilot bar at the bottom left.
+  - PM callouts, approach deviation calls, ATC clearances, briefings,
+    fuel and top of descent calls, flight report.
+  - One double-click install: the voice engine has its own Python,
+    nothing to install but FlyWithLua.
+
+  Known limits
+  - Windows only, Level Up 737NG only.
+  - Voice commands and the copilot's voice are in English.
+  - This is a beta: if something goes wrong, send the files listed in
+    README.txt (section 5).
